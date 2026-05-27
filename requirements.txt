@@ -1,0 +1,7 @@
+fastapi==0.116.1
+uvicorn[standard]==0.34.3
+httpx==0.28.1
+openai==1.99.7
+redis[hiredis]==5.2.1
+gspread==6.1.4
+google-auth==2.38.0
